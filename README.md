@@ -71,12 +71,6 @@ These classifications are rule-based indicators and should not be considered man
 4. Upload the required dataset files.
 5. Run the notebook cells in sequence to execute the analysis.
 
-## References
-
-- Google Play Store review data.
-- Hutto, C. J., and Gilbert, E. (2014). *VADER: A Parsimonious Rule-Based Model for Sentiment Analysis of Social Media Text.*
-- NLTK Documentation: https://www.nltk.org/
-
 ## Conclusion
 
 This project demonstrates how sentiment analysis can be used to identify differences between user ratings and written feedback. It helps highlight cases where star ratings alone may not fully represent the opinions expressed by users in their reviews.
