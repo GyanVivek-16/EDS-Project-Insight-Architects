@@ -9,7 +9,7 @@ The dataset used in this project is hosted on Google Drive because of its large 
 
 1. Open the Google Drive link given above.
 2. Download the dataset to your computer.
-3. Open the project notebook (`Untitled13.ipynb`) in Google Colab.
+3. Open the project notebook  in Google Colab.
 4. Upload the downloaded CSV file to the Colab session or connect Google Drive.
 5. Run the notebook using the dataset.
 
